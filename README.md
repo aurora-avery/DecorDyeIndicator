@@ -7,6 +7,11 @@ A lightweight World of Warcraft retail addon that displays a paintbrush icon on 
 ## Features
 
 - **Paintbrush icon overlay** — a small 22×22 paintbrush icon appears in the top-right corner of the decor model preview when the item is dyeable.
+<p align="center">
+  <img src="PreviewDyeableDecor1.png" width="320" alt="Showing preview window with icon">
+  <img src="PreviewDyeableDecor2.png" width="320" alt="Shows all color variations you have for the item with name of applied dye">
+</p>
+  
 - **Catalog-definition detection** — checks the master `C_HousingCatalog` definition first, so the icon appears even on items with zero dyes currently applied (e.g. undyed or uncollected dyeable decor like the Closed Folk Curtains).
 - **Multi-signal fallback** — if the catalog API doesn't resolve the entry, the addon also inspects `catalogEntryInfo`, `variantInfo`, `GetCurrentDyeNames()`, and `allVariantInfos` as secondary signals.
 - **Tooltip** — hovering the paintbrush icon shows a "Dyeable Decor" tooltip.
