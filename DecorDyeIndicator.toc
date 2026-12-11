@@ -1,5 +1,5 @@
 ## IconTexture: Interface\AddOns\DecorDyeIndicator\Media\paintbrush.png
-## Interface: 120105
+## Interface: 120107, 120105
 
 ## Title: Decor Dye Indicator
 
@@ -7,6 +7,6 @@
 
 ## Author: Aurora
 
-## Version: 1.0.0
+## Version: 1.0.1
 
 Core.lua

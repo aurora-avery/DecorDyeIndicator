@@ -56,7 +56,7 @@ Install via the CurseForge or Wago app like any other addon — no extra steps r
 
 ## Requirements
 
-- **World of Warcraft Retail** (Interface version 120105 / patch 11.2.1 or compatible)
+- **World of Warcraft Retail** (Interface version 120107 / patch 12.1.7 or compatible)
 - The Blizzard `Blizzard_HousingModelPreview` addon (loaded automatically when you open the housing catalog)
 
 ---
@@ -64,6 +64,13 @@ Install via the CurseForge or Wago app like any other addon — no extra steps r
 ## Contributing
 
 Pull requests and issue reports are welcome. If you find a dyeable item where the icon does not appear, run `/ddi debug` while previewing it and include the output in your report — it will show exactly which fields Blizzard exposes for that entry.
+
+---
+
+## Changelog
+
+### 1.0.1
+- Updated for Patch 12.1.7 (Interface 120107). No code changes needed.
 
 ---
 
